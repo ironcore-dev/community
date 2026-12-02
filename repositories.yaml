@@ -381,6 +381,15 @@
       - name: network-contributors
         permission: triage
 
+- name: inisix
+  description: IPv6 only IronCore Network implementation.
+  collaborators:
+    teams:
+      - name: network-maintainers
+        permission: push
+      - name: network-contributors
+        permission: triage
+
 # Multi-Area: IaaS + Metal
 - name: kbake
   description: Declaritively build linux kernels 🐧
