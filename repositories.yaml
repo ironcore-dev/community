@@ -390,6 +390,15 @@
       - name: network-contributors
         permission: triage
 
+- name: fe-cni
+  description: IPv6 only Kubernetes CNI plugin for pod networking without overlay
+  collaborators:
+    teams:
+      - name: network-maintainers
+        permission: push
+      - name: network-contributors
+        permission: triage
+
 # Multi-Area: IaaS + Metal
 - name: kbake
   description: Declaritively build linux kernels 🐧
