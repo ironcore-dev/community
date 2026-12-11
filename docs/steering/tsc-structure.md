@@ -117,19 +117,19 @@ The representatives currently elected for each topic area.
 
 | Name | GitHub | Employer |
 | ---- | ------ | -------- |
-|           |        |          |
-|           |        |          |
+| Benjamin Alpert | [balpert89](https://github.com/balpert89) | T-Systems |
+| Daniel Gonzalez Nothnagel | [gonzolino](https://github.com/gonzolino) | SAP SE |
 
 ### Metal
 
 | Name | GitHub | Employer |
 | ---- | ------ | -------- |
-|           |        |          |
-|           |        |          |
+| Axel Christ | [adracus](https://github.com/adracus) | SAP SE |
+| Konstantin Koslowski | [xkonni](https://github.com/xkonni) | SAP SE |
 
 ### Network
 
 | Name | GitHub | Employer |
 | ---- | ------ | -------- |
-|           |        |          |
-|           |        |          |
+| Tao Li | [byteocean](https://github.com/byteocean) | SAP SE |
+| Guvenc Gulce | [guvenc](https://github.com/guvenc) | n/a |
