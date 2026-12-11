@@ -68,13 +68,11 @@
   members:
     - afritzler
     - balpert89
-    # - fa-at-pulsit
-    - FlorinPeter
-    - gehoern
-    - lukasfrank
-    - maxmoehl
-    - mTarabyte
-    # - schucly
+    - gonzolino
+    - adracus
+    - xkonni
+    - byteocean
+    - guvenc
 
 - name: project-managers
   description: Manage and triage issues in the whole org
