@@ -5,6 +5,15 @@ resource "github_team" "team" {
   notification_setting = var.notification_setting
 }
 
+resource "github_team_settings" "settings" {
+  team_id = github_team.team.id
+  notify  = var.notify
+  review_request_delegation {
+    algorithm    = var.review_request_delegation_algorithm
+    member_count = var.review_request_delegation_member_count
+  }
+}
+
 resource "github_team_members" "members" {
   team_slug = github_team.team.slug
 

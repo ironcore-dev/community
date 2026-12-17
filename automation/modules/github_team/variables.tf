@@ -33,6 +33,37 @@ variable "notification_setting" {
   }
 }
 
+variable "notify" {
+  description = "Whether to notify the entire team when a review is requested from the team"
+  type        = bool
+  default     = true
+  nullable    = false
+}
+
+variable "review_request_delegation_algorithm" {
+  description = "The algorithm used to assign reviewers when a review is requested from the team (ROUND_ROBIN or LOAD_BALANCE)"
+  type        = string
+  default     = "ROUND_ROBIN"
+  nullable    = false
+
+  validation {
+    condition     = contains(["ROUND_ROBIN", "LOAD_BALANCE"], var.review_request_delegation_algorithm)
+    error_message = "Review request delegation algorithm must be either 'ROUND_ROBIN' or 'LOAD_BALANCE'."
+  }
+}
+
+variable "review_request_delegation_member_count" {
+  description = "The number of team members to assign to a review request"
+  type        = number
+  default     = 1
+  nullable    = false
+
+  validation {
+    condition     = var.review_request_delegation_member_count >= 1 && floor(var.review_request_delegation_member_count) == var.review_request_delegation_member_count
+    error_message = "Review request delegation member count must be a positive integer."
+  }
+}
+
 variable "members" {
   description = "List of team members with their role (member or maintainer)"
   type = list(object({
